@@ -1,2 +1,6 @@
 facebook.com
 m.facebook.com
+instagram.com
+m.instagram.com
+youtube.com
+m.youtube.com
